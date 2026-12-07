@@ -1,4 +1,4 @@
-const CACHE_NAME = 'beer-money-202612061613';
+const CACHE_NAME = 'beer-money-202612072037';
 const ASSETS = ['./index.html'];
 
 self.addEventListener('install', e => {
