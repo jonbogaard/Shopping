@@ -1,7 +1,7 @@
 {
   "woolly_boxer": {
     "first_failure": "2026-12-24",
-    "consecutive_days": 2,
+    "consecutive_days": 3,
     "last_error": "Could not extract price from page text",
     "alerted": true
   }
